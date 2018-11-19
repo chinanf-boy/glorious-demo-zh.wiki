@@ -1,6 +1,6 @@
-您可以使用Glorious Demo轻松突出显示您的代码[PrismJS](https://prismjs.com/).
+您可以使用[PrismJS](https://prismjs.com/)轻松高亮您Glorious Demo的代码。
 
-## Basic Highlight
+##  Highlight 基本
 
 ```javascript
 import '@glorious/demo/gdemo.min.css';
@@ -30,16 +30,16 @@ demo
   .end();
 ```
 
-## Language-Specific Highlight
+## 指定语言 的Highlight
 
-突出显示除以外的任何语言*HTML*,*CSS*要么*使用Javascript*,确保包括其各自的Prism包:
+要高亮，除*HTML*,*CSS*要么*Javascript*以外的任何语言,确保包括其各自的Prism包:
 
 ```javascript
 import '@glorious/demo/gdemo.min.css';
 import 'prismjs/themes/prism-tomorrow.css';
 import GDemo from '@glorious/demo';
 import Prism from 'prismjs';
-import 'prismjs/components/prism-ruby'; // Ruby language specific package
+import 'prismjs/components/prism-ruby'; // Ruby 语言指定包
 
 const demo = new GDemo('#container');
 
@@ -63,12 +63,12 @@ demo
   .end();
 ```
 
-## Theme-Specific highlight
+## 指定主题 highlight
 
 Prism为您提供一些优秀的主题.要使用其中一个,您需要做的就是包含*主题的CSS*:
 
 ```javascript
-import 'prismjs/themes/prism-dark.css'; // Some other Prism theme
+import 'prismjs/themes/prism-dark.css'; // 一些其他的主题
 import '@glorious/demo/gdemo.min.css';
 import GDemo from '@glorious/demo';
 import Prism from 'prismjs';
@@ -95,15 +95,15 @@ demo
   .end();
 ```
 
-## Using Prism via CDN
+## 通过 CDN 使用 Prism
 
 ```html
 <!-- Prism -->
 <script src="https://cdn.jsdelivr.net/npm/prismjs"></script>
 
-<!-- Prism Language-Specific -->
+<!-- Prism 语言指定 -->
 <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-ruby.js"></script>
 
-<!-- Prism Theme-Specific -->
+<!-- Prism 主题指定 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css">
 ```
